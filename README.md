@@ -2,24 +2,26 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/andre-schomakers/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://www.highmed.org/en/junior-research-group-ixplain_cds"><img src="https://img.shields.io/badge/website-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="iXplain_CDS"></a>
 </p>
 
 <p align="center">
-  <strong> 💻 Medical Data Engineer &nbsp; | &nbsp; 📷 Board certified Radiographer </strong>
+  <strong> 💻 Medical Computer Scientist &nbsp; | &nbsp; 📷 Board certified Radiographer </strong>
 </p>
 
 <p align="center">
 Hey, 
-my name is André and I'm a passionate medical informatics student at UMIT Tyrol. Additionally, I completed training as a board certified radiographer with work experience as e.g. the commissioned CT lead radiographer at Charité Berlin - one of the largest radiology departments in Europe. Currently I am working as a Junior Research Associate in the field of medical imaging, where I mainly perform data engineering tasks on radiological DICOM images.
+my name is André and I'm a passionate medical informatics student at UMIT Tyrol.
+Additionally, I completed training as a board certified radiographer with work experience as e.g. the commissioned CT lead radiographer at Charité Berlin - one of the largest radiology departments in Europe.
+Having worked as a junior research associate in medical imaging computing at the Peter L. Reichertz Institute in Hanover, I recently joined the AI and Imaging Data Science working group led by Dr Daniel Pinto dos Santos at the University Medical Centre in Mainz.
 </p>
 
 ---
 
 ## 💼 Latest job updates:
 
-- **UMIT Tyrol**: Graduate student (MSc.) in medical informatics (Oct 2024 - Present)
-- **Medical School Hannover - PLRI**: Junior Research Associate in medical imaging informatics. Member of the HiGHmed junior research group iXplain_CDS, lead by Dr. Dominik Wolff (May 2024 - Present)
+- **UMIT Tyrol**: Graduate student (M.Sc.) in medical informatics (Oct 2024 - Present)
+- **University Medical Centre Mainz**: Research assistant in the field of software development (structured reporting in radiology) and medical data science. Thesis: _Predicting pulmonary embolism based on computed tomography and structured report data_.
+- **Medical School Hannover - PLRI**: Junior Research Associate in medical imaging informatics. Member of the HiGHmed junior research group iXplain_CDS, led by Dr. Dominik Wolff (May 2024 - July 2026)
 - **Medical School Hannover - PLRI**: Intern and research assistant in the field of signal processing. Machine learning algorithms were utilized for human activity recognition based on head-worn accelerometer measurements. Thesis: "_Using a head-mounted inertial sensor to determine physical activity based on machine learning_" (Sept 2023 - Apr 2024)
 - ... visit LinkedIn for more!
 ## 🛠 Tech Stack
